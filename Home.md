@@ -1,4 +1,4 @@
-mac Android NDK 配置# 
+# mac Android NDK 配置
 1、下载ndk，解压，下载地址：https://developer.android.com/ndk/downloads/
 ndk版本跟电脑系统版本是有关联的，我的mac系统是ios 10.12，所以只能用ndk-14；
 
